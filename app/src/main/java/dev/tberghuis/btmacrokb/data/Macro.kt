@@ -55,7 +55,7 @@ private fun getDatabase(context: Context): AppDatabase {
       AppDatabase::class.java,
       "autotyper.db"
     )
-      .fallbackToDestructiveMigration()
+      .fallbackToDestructiveMigration(true)
       .build()
     INSTANCE = instance
     instance
