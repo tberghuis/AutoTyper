@@ -14,9 +14,7 @@ room = "2.8.5"
 kotlinx-serialization-json = "1.13.0"
 # https://github.com/google/ksp/releases
 ksp = "2.3.6"
-androidx-glance = "1.2.0"
 androidxDataStore = "1.3.0"
-
 
 # manual version check
 accompanist = "0.37.3"
@@ -44,8 +42,6 @@ room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
 room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 androidx-compose-material-iconsExtended = { module = "androidx.compose.material:material-icons-extended" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization-json" }
-androidx-glance-appwidget = { module = "androidx.glance:glance-appwidget", version.ref = "androidx-glance" }
-androidx-glance-material3 = { module = "androidx.glance:glance-material3", version.ref = "androidx-glance" }
 
 androidx-dataStore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "androidxDataStore" }
 
