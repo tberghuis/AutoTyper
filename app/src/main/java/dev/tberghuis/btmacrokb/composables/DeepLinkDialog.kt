@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.BasicAlertDialog
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.ExposedDropdownMenu
@@ -28,7 +27,6 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import dev.tberghuis.btmacrokb.screens.MacroDetailScreenVm
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun DeepLinkDialog(
   onDismissRequest: () -> Unit,
@@ -39,7 +37,7 @@ fun DeepLinkDialog(
     onDismissRequest = onDismissRequest,
     modifier = Modifier,
   ) {
-    Surface() {
+    Surface {
       Column(modifier = Modifier.padding(16.dp)) {
         Text("Deep Link")
         Text(
@@ -74,7 +72,6 @@ fun DeepLinkDialog(
   }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun PairedDeviceDropdown(
   vm: MacroDetailScreenVm = viewModel()
