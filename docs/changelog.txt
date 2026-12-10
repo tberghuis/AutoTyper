@@ -1,3 +1,6 @@
+v1.4.0    2026-12-10    001-policy
+  targetSdk 36
+
 v1.3.0    2025-02-16    dev-deeplink
   feature - type script with deeplink
 
