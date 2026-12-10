@@ -1,6 +1,6 @@
 [versions]
-agp = "8.13.2"
-kotlin = "2.1.0"
+agp = "9.5.3"
+kotlin = "2.2.10"
 coreKtx = "1.15.0"
 junit = "4.13.2"
 junitVersion = "1.2.1"
@@ -10,10 +10,10 @@ activityCompose = "1.10.0"
 composeBom = "2025.01.01"
 androidxLifecycle = "2.8.7"
 androidxNavigation = "2.8.6"
-room = "2.6.1"
+room = "2.8.5"
 kotlinx-serialization-json = "1.8.0"
 # https://github.com/google/ksp/releases
-ksp = "2.1.0-1.0.29"
+ksp = "2.3.6"
 androidx-glance = "1.1.1"
 androidxDataStore = "1.1.2"
 
