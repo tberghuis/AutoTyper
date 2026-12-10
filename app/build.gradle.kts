@@ -7,7 +7,11 @@ plugins {
 
 android {
   namespace = "dev.tberghuis.btmacrokb"
-  compileSdk = 37
+  compileSdk {
+    version = release(37) {
+      minorApiLevel = 1
+    }
+  }
 
   defaultConfig {
     applicationId = "dev.tberghuis.btmacrokb"
