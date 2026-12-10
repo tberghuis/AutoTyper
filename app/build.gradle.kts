@@ -17,7 +17,7 @@ android {
     applicationId = "dev.tberghuis.btmacrokb"
     // todo test sdk 28 29
     minSdk = 28
-    targetSdk = 35
+    targetSdk = 36
     versionCode = 5
     versionName = "1.3.0"
 
